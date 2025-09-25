@@ -1,1 +1,2 @@
 # python-week8-CORD-19-dataset
+This project is a Streamlit-powered dashboard for exploring COVID-19 research trends using the CORD-19 metadata. It visualizes publication patterns over time, highlights top publishing journals, generates word clouds from paper titles, and shows the distribution of sources like PMC and bioRxiv. Users can interactively filter by year and journal, preview sample data, and view responsive charts. To run the app, use streamlit run meta.py. The project folder includes meta.py, metadata.csv, and this README.md.
